@@ -1,10 +1,7 @@
 {
   "serverName": "ARONNOS SHOP",
-  "serverIp": "hello@aronnos.shop",
-  "bedrockPort": 19132,
-  "bedrockPlayersCanJoin": false,
-  "discordLink": "https://discord.gg/S763GafZPR",
-  "logoPath": "",
+  "discordLink": "https://discord.gg/AvWPGZ7xmS",
+  "logoPath": "file_00000000f4848246aba5bf2f908ed328.png",
   "defaultColour": "blue",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }

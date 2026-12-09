@@ -1,0 +1,246 @@
+{
+  "_help": "store.json = everything you sell on the store. Prices, perks, coin packs, crate keys, page words and page colours all live here. Copy a { } block to add an item, delete a block to remove one. config.json has the server name, IP and Discord link; site.json has the homepage settings.",
+  "currency": {
+    "_help": "The money players can pay in. 'rate' = how many of this currency equal 1 unit of 'base'. 'decimals' = digits after the decimal point (0 shows ₹449, 2 shows $4.99).",
+    "default": "BDT",
+    "base": "BDT",
+    "options": {
+      "BDT": {
+        "label": "BDT",
+        "symbol": "৳",
+        "decimals": 0,
+        "rate": 1
+      },
+      "USD": {
+        "label": "USD",
+        "symbol": "$",
+        "decimals": 2,
+        "rate": 0.0082
+      }
+    }
+  },
+  "scroll": {
+    "_help": "'enabled': false freezes the store page (no background colour shift, no fade-ins). 'colourShift' moves the background colour as you scroll. 'reveal' fades cards and headings in as they reach the screen.",
+    "enabled": true,
+    "colourShift": true,
+    "reveal": true
+  },
+  "redirect": {
+    "_help": "Where 'Buy now' / 'Continue to payment' sends players when the item has no orderLink of its own. Leave it empty to use the Discord link from config.json.",
+    "defaultOrderLink": ""
+  },
+  "pages": {
+    "_help": "One block per store page. 'navLabel' = the tab name in the store menu. 'colour' = the colour of the whole page (a name like gold, purple, blue or a hex value; empty = the site colour from config.json). 'cards' (coins and keys) are the packs for sale.",
+    "ranks": {
+      "navLabel": "Websites",
+      "colour": "",
+      "title": "Website packages",
+      "subtitle": "Choose a website package. ARONNOS SHOP builds fast, modern and mobile-friendly websites for your business.",
+      "boardTitle": "Available packages",
+      "boardText": "Every website is designed, built and delivered by ARONNOS SHOP.",
+      "note": "Need a custom quote? Contact us and we will reply quickly.",
+      "buttonText": "Order Now",
+      "orderLink": ""
+    },
+    "coins": {
+      "navLabel": "Add-ons",
+      "colour": "gold",
+      "title": "Add-ons",
+      "subtitle": "Extra services to make your website complete.",
+      "boardTitle": "Popular add-ons",
+      "boardText": "Add these to any website package.",
+      "note": "",
+      "buttonText": "Add service",
+      "cards": [
+        {
+          "name": "Logo design",
+          "amount": "Logo",
+          "image": "assets/coin.png",
+          "price": {
+            "BDT": 1500,
+            "USD": 12
+          },
+          "colour": "gold",
+          "tagline": "A simple professional logo for your brand.",
+          "perks": [
+            "2 logo concepts",
+            "PNG & SVG files"
+          ],
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "name": "Domain & hosting",
+          "amount": "1 yr",
+          "image": "assets/coin.png",
+          "price": {
+            "BDT": 3500,
+            "USD": 29
+          },
+          "colour": "#eab308",
+          "tagline": "We set up your domain and hosting.",
+          "perks": [
+            "Domain registration help",
+            "Hosting setup",
+            "SSL included"
+          ],
+          "featured": true,
+          "badge": "Popular"
+        },
+        {
+          "name": "SEO boost",
+          "amount": "SEO",
+          "image": "assets/coin.png",
+          "price": {
+            "BDT": 4000,
+            "USD": 33
+          },
+          "colour": "orange",
+          "tagline": "Help your site show up on Google.",
+          "perks": [
+            "Meta tags & sitemap",
+            "Google Search Console setup"
+          ],
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    "keys": {
+      "navLabel": "Support",
+      "colour": "purple",
+      "title": "Maintenance plans",
+      "subtitle": "Keep your website updated, safe and running smoothly.",
+      "boardTitle": "Support plans",
+      "boardText": "Monthly plans for updates, fixes and security.",
+      "note": "",
+      "buttonText": "Get plan",
+      "cards": [
+        {
+          "name": "Basic care",
+          "amount": "1 mo",
+          "image": "assets/key.png",
+          "price": {
+            "BDT": 800,
+            "USD": 7
+          },
+          "colour": "purple",
+          "tagline": "Small fixes and text updates.",
+          "perks": [
+            "Up to 3 small edits",
+            "Email support"
+          ],
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "name": "Standard care",
+          "amount": "3 mo",
+          "image": "assets/key.png",
+          "price": {
+            "BDT": 2000,
+            "USD": 16
+          },
+          "colour": "#a855f7",
+          "tagline": "Regular updates and backups.",
+          "perks": [
+            "Monthly updates",
+            "Backups",
+            "Priority support"
+          ],
+          "featured": true,
+          "badge": "Best value"
+        },
+        {
+          "name": "Premium care",
+          "amount": "6 mo",
+          "image": "assets/key.png",
+          "price": {
+            "BDT": 3500,
+            "USD": 29
+          },
+          "colour": "pink",
+          "tagline": "Full care for growing businesses.",
+          "perks": [
+            "Unlimited small edits",
+            "Security checks",
+            "Fast replies"
+          ],
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    }
+  },
+  "_ranksHelp": "Ranks are text only - no artwork is shown on rank cards or the rank detail page. Copy a rank block { ... } to add another rank and delete a block to remove one. 'colour' can be a name (red, blue, green, teal, gold, ...) or any hex value such as #22c55e. 'price' can be per currency, one plain number in the base currency, or ready-made text like \"$4.99\". 'featured': true makes it the most popular rank. 'orderLink' is optional - leave it empty to use redirect.defaultOrderLink, then your Discord link.",
+  "ranks": [
+    {
+      "name": "Starter Website",
+      "price": {
+        "BDT": 5000,
+        "USD": 41
+      },
+      "colour": "blue",
+      "tagline": "A clean one-page site to get you online fast.",
+      "perks": [
+        "1-page responsive design",
+        "Contact form & WhatsApp button",
+        "Mobile friendly",
+        "Delivered in 3-5 days"
+      ],
+      "featured": false,
+      "badge": ""
+    },
+    {
+      "name": "Business Website",
+      "price": {
+        "BDT": 12000,
+        "USD": 98
+      },
+      "colour": "purple",
+      "tagline": "A complete multi-page site for your business.",
+      "perks": [
+        "Up to 6 pages",
+        "Custom design & branding",
+        "Basic SEO setup",
+        "Free domain connect"
+      ],
+      "featured": true,
+      "badge": "Popular"
+    },
+    {
+      "name": "E-commerce Store",
+      "price": {
+        "BDT": 25000,
+        "USD": 205
+      },
+      "colour": "gold",
+      "tagline": "Sell your products online with a full shop.",
+      "perks": [
+        "Product & cart system",
+        "bKash / Nagad / card payment setup",
+        "Admin panel",
+        "Order management"
+      ],
+      "featured": false,
+      "badge": ""
+    },
+    {
+      "name": "Custom Web App",
+      "price": {
+        "BDT": 45000,
+        "USD": 369
+      },
+      "colour": "orange",
+      "tagline": "A fully custom website or web application.",
+      "perks": [
+        "Custom features & dashboard",
+        "Database & login system",
+        "Premium UI/UX",
+        "Priority support"
+      ],
+      "featured": false,
+      "badge": ""
+    }
+  ]
+}
